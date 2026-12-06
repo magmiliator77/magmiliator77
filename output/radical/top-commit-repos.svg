@@ -26,14 +26,14 @@
   <rect x="196" y="127" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
   <rect x="196" y="127" width="14.01" height="10" rx="3" fill="#ae81ff"/>
   <text x="334" y="135" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">59</text>
-  <circle cx="24" cy="151" r="4" fill="#4F5D95"/>
-  <text x="34" y="155" font-size="12" fill="#a9fef7">tablon-anuncios</text>
+  <circle cx="24" cy="151" r="4" fill="#b07219"/>
+  <text x="34" y="155" font-size="12" fill="#a9fef7">tienda-online-spring-…</text>
   <rect x="196" y="147" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
-  <rect x="196" y="147" width="7.36" height="10" rx="3" fill="#ae81ff"/>
-  <text x="334" y="155" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">31</text>
-  <circle cx="24" cy="171" r="4" fill="#89e051"/>
-  <text x="34" y="175" font-size="12" fill="#a9fef7">Private repo</text>
+  <rect x="196" y="147" width="13.06" height="10" rx="3" fill="#ae81ff"/>
+  <text x="334" y="155" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">55</text>
+  <circle cx="24" cy="171" r="4" fill="#4F5D95"/>
+  <text x="34" y="175" font-size="12" fill="#a9fef7">tablon-anuncios</text>
   <rect x="196" y="167" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
-  <rect x="196" y="167" width="6.17" height="10" rx="3" fill="#ae81ff"/>
-  <text x="334" y="175" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">26</text>
+  <rect x="196" y="167" width="7.36" height="10" rx="3" fill="#ae81ff"/>
+  <text x="334" y="175" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">31</text>
 </svg>

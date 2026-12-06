@@ -4,20 +4,14 @@
   <line x1="35" y1="45" x2="35" y2="155" stroke="#f8d847"/>
   <line x1="31" y1="155" x2="35" y2="155" stroke="#f8d847"/>
   <text x="29" y="158" font-size="10" fill="#f8d847" text-anchor="end">0</text>
-  <line x1="31" y1="140" x2="35" y2="140" stroke="#f8d847"/>
-  <text x="29" y="143" font-size="10" fill="#f8d847" text-anchor="end">20</text>
-  <line x1="31" y1="124" x2="35" y2="124" stroke="#f8d847"/>
-  <text x="29" y="127" font-size="10" fill="#f8d847" text-anchor="end">40</text>
-  <line x1="31" y1="108" x2="35" y2="108" stroke="#f8d847"/>
-  <text x="29" y="111" font-size="10" fill="#f8d847" text-anchor="end">60</text>
-  <line x1="31" y1="93" x2="35" y2="93" stroke="#f8d847"/>
-  <text x="29" y="96" font-size="10" fill="#f8d847" text-anchor="end">80</text>
-  <line x1="31" y1="77" x2="35" y2="77" stroke="#f8d847"/>
-  <text x="29" y="80" font-size="10" fill="#f8d847" text-anchor="end">100</text>
-  <line x1="31" y1="61" x2="35" y2="61" stroke="#f8d847"/>
-  <text x="29" y="64" font-size="10" fill="#f8d847" text-anchor="end">120</text>
+  <line x1="31" y1="128" x2="35" y2="128" stroke="#f8d847"/>
+  <text x="29" y="131" font-size="10" fill="#f8d847" text-anchor="end">50</text>
+  <line x1="31" y1="100" x2="35" y2="100" stroke="#f8d847"/>
+  <text x="29" y="103" font-size="10" fill="#f8d847" text-anchor="end">100</text>
+  <line x1="31" y1="73" x2="35" y2="73" stroke="#f8d847"/>
+  <text x="29" y="76" font-size="10" fill="#f8d847" text-anchor="end">150</text>
   <line x1="31" y1="45" x2="35" y2="45" stroke="#f8d847"/>
-  <text x="29" y="48" font-size="10" fill="#f8d847" text-anchor="end">140</text>
+  <text x="29" y="48" font-size="10" fill="#f8d847" text-anchor="end">200</text>
   <line x1="35" y1="155" x2="325" y2="155" stroke="#f8d847"/>
   <line x1="40" y1="155" x2="40" y2="159" stroke="#f8d847"/>
   <text x="40" y="171" font-size="10" fill="#f8d847" text-anchor="middle">0</text>
@@ -29,29 +23,29 @@
   <text x="258" y="171" font-size="10" fill="#f8d847" text-anchor="middle">18</text>
   <line x1="319" y1="155" x2="319" y2="159" stroke="#f8d847"/>
   <text x="319" y="171" font-size="10" fill="#f8d847" text-anchor="middle">23</text>
-  <rect x="35.00" y="49.71" width="11.12" height="105.29" rx="2" fill="#ae81ff"><title>00:00 — 134 commits</title></rect>
-  <rect x="47.12" y="111.79" width="11.12" height="43.21" rx="2" fill="#ae81ff"><title>01:00 — 55 commits</title></rect>
-  <rect x="59.25" y="130.64" width="11.12" height="24.36" rx="2" fill="#ae81ff"><title>02:00 — 31 commits</title></rect>
+  <rect x="35.00" y="81.30" width="11.12" height="73.70" rx="2" fill="#ae81ff"><title>00:00 — 134 commits</title></rect>
+  <rect x="47.12" y="124.75" width="11.12" height="30.25" rx="2" fill="#ae81ff"><title>01:00 — 55 commits</title></rect>
+  <rect x="59.25" y="137.95" width="11.12" height="17.05" rx="2" fill="#ae81ff"><title>02:00 — 31 commits</title></rect>
   <rect x="71.38" y="155.00" width="11.12" height="0.00" rx="2" fill="#ae81ff"><title>03:00 — 0 commits</title></rect>
   <rect x="83.50" y="155.00" width="11.12" height="0.00" rx="2" fill="#ae81ff"><title>04:00 — 0 commits</title></rect>
   <rect x="95.62" y="155.00" width="11.12" height="0.00" rx="2" fill="#ae81ff"><title>05:00 — 0 commits</title></rect>
-  <rect x="107.75" y="154.21" width="11.12" height="0.79" rx="2" fill="#ae81ff"><title>06:00 — 1 commits</title></rect>
-  <rect x="119.88" y="139.29" width="11.12" height="15.71" rx="2" fill="#ae81ff"><title>07:00 — 20 commits</title></rect>
-  <rect x="132.00" y="97.64" width="11.12" height="57.36" rx="2" fill="#ae81ff"><title>08:00 — 73 commits</title></rect>
-  <rect x="144.12" y="61.50" width="11.12" height="93.50" rx="2" fill="#ae81ff"><title>09:00 — 119 commits</title></rect>
-  <rect x="156.25" y="62.29" width="11.12" height="92.71" rx="2" fill="#ae81ff"><title>10:00 — 118 commits</title></rect>
-  <rect x="168.38" y="89.79" width="11.12" height="65.21" rx="2" fill="#ae81ff"><title>11:00 — 83 commits</title></rect>
-  <rect x="180.50" y="89.79" width="11.12" height="65.21" rx="2" fill="#ae81ff"><title>12:00 — 83 commits</title></rect>
-  <rect x="192.62" y="58.36" width="11.12" height="96.64" rx="2" fill="#ae81ff"><title>13:00 — 123 commits</title></rect>
-  <rect x="204.75" y="107.07" width="11.12" height="47.93" rx="2" fill="#ae81ff"><title>14:00 — 61 commits</title></rect>
-  <rect x="216.88" y="123.57" width="11.12" height="31.43" rx="2" fill="#ae81ff"><title>15:00 — 40 commits</title></rect>
-  <rect x="229.00" y="103.14" width="11.12" height="51.86" rx="2" fill="#ae81ff"><title>16:00 — 66 commits</title></rect>
-  <rect x="241.12" y="113.36" width="11.12" height="41.64" rx="2" fill="#ae81ff"><title>17:00 — 53 commits</title></rect>
-  <rect x="253.25" y="104.71" width="11.12" height="50.29" rx="2" fill="#ae81ff"><title>18:00 — 64 commits</title></rect>
-  <rect x="265.38" y="107.07" width="11.12" height="47.93" rx="2" fill="#ae81ff"><title>19:00 — 61 commits</title></rect>
-  <rect x="277.50" y="114.14" width="11.12" height="40.86" rx="2" fill="#ae81ff"><title>20:00 — 52 commits</title></rect>
-  <rect x="289.62" y="130.64" width="11.12" height="24.36" rx="2" fill="#ae81ff"><title>21:00 — 31 commits</title></rect>
-  <rect x="301.75" y="96.86" width="11.12" height="58.14" rx="2" fill="#ae81ff"><title>22:00 — 74 commits</title></rect>
-  <rect x="313.88" y="100.00" width="11.12" height="55.00" rx="2" fill="#ae81ff"><title>23:00 — 70 commits</title></rect>
+  <rect x="107.75" y="154.45" width="11.12" height="0.55" rx="2" fill="#ae81ff"><title>06:00 — 1 commits</title></rect>
+  <rect x="119.88" y="144.00" width="11.12" height="11.00" rx="2" fill="#ae81ff"><title>07:00 — 20 commits</title></rect>
+  <rect x="132.00" y="114.85" width="11.12" height="40.15" rx="2" fill="#ae81ff"><title>08:00 — 73 commits</title></rect>
+  <rect x="144.12" y="89.55" width="11.12" height="65.45" rx="2" fill="#ae81ff"><title>09:00 — 119 commits</title></rect>
+  <rect x="156.25" y="63.70" width="11.12" height="91.30" rx="2" fill="#ae81ff"><title>10:00 — 166 commits</title></rect>
+  <rect x="168.38" y="109.35" width="11.12" height="45.65" rx="2" fill="#ae81ff"><title>11:00 — 83 commits</title></rect>
+  <rect x="180.50" y="109.35" width="11.12" height="45.65" rx="2" fill="#ae81ff"><title>12:00 — 83 commits</title></rect>
+  <rect x="192.62" y="87.35" width="11.12" height="67.65" rx="2" fill="#ae81ff"><title>13:00 — 123 commits</title></rect>
+  <rect x="204.75" y="121.45" width="11.12" height="33.55" rx="2" fill="#ae81ff"><title>14:00 — 61 commits</title></rect>
+  <rect x="216.88" y="132.45" width="11.12" height="22.55" rx="2" fill="#ae81ff"><title>15:00 — 41 commits</title></rect>
+  <rect x="229.00" y="118.70" width="11.12" height="36.30" rx="2" fill="#ae81ff"><title>16:00 — 66 commits</title></rect>
+  <rect x="241.12" y="122.55" width="11.12" height="32.45" rx="2" fill="#ae81ff"><title>17:00 — 59 commits</title></rect>
+  <rect x="253.25" y="119.80" width="11.12" height="35.20" rx="2" fill="#ae81ff"><title>18:00 — 64 commits</title></rect>
+  <rect x="265.38" y="121.45" width="11.12" height="33.55" rx="2" fill="#ae81ff"><title>19:00 — 61 commits</title></rect>
+  <rect x="277.50" y="126.40" width="11.12" height="28.60" rx="2" fill="#ae81ff"><title>20:00 — 52 commits</title></rect>
+  <rect x="289.62" y="137.95" width="11.12" height="17.05" rx="2" fill="#ae81ff"><title>21:00 — 31 commits</title></rect>
+  <rect x="301.75" y="114.30" width="11.12" height="40.70" rx="2" fill="#ae81ff"><title>22:00 — 74 commits</title></rect>
+  <rect x="313.88" y="116.50" width="11.12" height="38.50" rx="2" fill="#ae81ff"><title>23:00 — 70 commits</title></rect>
   <text x="180" y="189" font-size="11" fill="#f8d847" text-anchor="middle">hour of day</text>
 </svg>
