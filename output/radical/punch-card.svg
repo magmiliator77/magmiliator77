@@ -140,14 +140,14 @@
   <circle cx="162" cy="133" r="5.50" fill="#ae81ff"><title>Sat 10:00 — 63</title></circle>
   <circle cx="174" cy="133" r="1.83" fill="#ae81ff"><title>Sat 11:00 — 7</title></circle>
   <circle cx="186" cy="133" r="1.50" fill="#ae81ff"><title>Sat 12:00 — 3</title></circle>
-  <circle cx="198" cy="133" r="1.55" fill="#ae81ff"><title>Sat 13:00 — 5</title></circle>
+  <circle cx="198" cy="133" r="1.50" fill="#ae81ff"><title>Sat 13:00 — 4</title></circle>
   <circle cx="210" cy="133" r="1.50" fill="#ae81ff"><title>Sat 14:00 — 3</title></circle>
-  <circle cx="222" cy="133" r="1.70" fill="#ae81ff"><title>Sat 15:00 — 6</title></circle>
-  <circle cx="234" cy="133" r="1.50" fill="#ae81ff"><title>Sat 16:00 — 2</title></circle>
+  <circle cx="222" cy="133" r="1.55" fill="#ae81ff"><title>Sat 15:00 — 5</title></circle>
+  <circle cx="234" cy="133" r="1.50" fill="#ae81ff"><title>Sat 16:00 — 1</title></circle>
   <circle cx="246" cy="133" r="2.30" fill="#ae81ff"><title>Sat 17:00 — 11</title></circle>
   <circle cx="258" cy="133" r="1.50" fill="#ae81ff"><title>Sat 18:00 — 2</title></circle>
-  <circle cx="270" cy="133" r="1.50" fill="#ae81ff"><title>Sat 19:00 — 3</title></circle>
-  <circle cx="282" cy="133" r="1.83" fill="#ae81ff"><title>Sat 20:00 — 7</title></circle>
+  <circle cx="270" cy="133" r="1.50" fill="#ae81ff"><title>Sat 19:00 — 2</title></circle>
+  <circle cx="282" cy="133" r="1.70" fill="#ae81ff"><title>Sat 20:00 — 6</title></circle>
   <circle cx="294" cy="133" r="1.50" fill="#ae81ff"><title>Sat 21:00 — 2</title></circle>
   <circle cx="306" cy="133" r="1.50" fill="#ae81ff"><title>Sat 22:00 — 2</title></circle>
   <circle cx="318" cy="133" r="1.50" fill="#ae81ff"><title>Sat 23:00 — 2</title></circle>
@@ -164,8 +164,8 @@
   <circle cx="150" cy="150" r="1.50" fill="#ae81ff"><title>Sun 09:00 — 1</title></circle>
   <circle cx="162" cy="150" r="1.96" fill="#ae81ff"><title>Sun 10:00 — 8</title></circle>
   <circle cx="174" cy="150" r="1.50" fill="#ae81ff"><title>Sun 11:00 — 3</title></circle>
-  <circle cx="186" cy="150" r="1.50" fill="#ae81ff"><title>Sun 12:00 — 3</title></circle>
-  <circle cx="198" cy="150" r="1.70" fill="#ae81ff"><title>Sun 13:00 — 6</title></circle>
+  <circle cx="186" cy="150" r="1.50" fill="#ae81ff"><title>Sun 12:00 — 2</title></circle>
+  <circle cx="198" cy="150" r="1.55" fill="#ae81ff"><title>Sun 13:00 — 5</title></circle>
   <circle cx="210" cy="150" r="1.50" fill="#ae81ff"><title>Sun 14:00 — 2</title></circle>
   <circle cx="222" cy="150" r="1.50" fill="#ae81ff"><title>Sun 15:00 — 2</title></circle>
   <circle cx="234" cy="150" r="1.50" fill="#ae81ff"><title>Sun 16:00 — 3</title></circle>

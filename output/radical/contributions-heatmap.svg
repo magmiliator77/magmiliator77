@@ -201,6 +201,7 @@
   <text x="147" y="116" font-size="10" fill="#f8d847">Sep</text>
   <text x="183" y="116" font-size="10" fill="#f8d847">Oct</text>
   <text x="219" y="116" font-size="10" fill="#f8d847">Nov</text>
+  <text x="264" y="116" font-size="10" fill="#f8d847">Dec</text>
   <rect x="30" y="120" width="8" height="8" rx="1.5" fill="#8765c7"><title>2026-06-08 — 4</title></rect>
   <rect x="30" y="129" width="8" height="8" rx="1.5" fill="#8765c7"><title>2026-06-09 — 3</title></rect>
   <rect x="30" y="138" width="8" height="8" rx="1.5" fill="#614a90"><title>2026-06-10 — 2</title></rect>
@@ -383,4 +384,5 @@
   <rect x="255" y="156" width="8" height="8" rx="1.5" fill="#3a2e58"><title>2026-12-04 — 1</title></rect>
   <rect x="255" y="165" width="8" height="8" rx="1.5" fill="#ae81ff"><title>2026-12-05 — 56</title></rect>
   <rect x="255" y="174" width="8" height="8" rx="1.5" fill="#141321"><title>2026-12-06 — 0</title></rect>
+  <rect x="264" y="120" width="8" height="8" rx="1.5" fill="#141321"><title>2026-12-07 — 0</title></rect>
 </svg>
