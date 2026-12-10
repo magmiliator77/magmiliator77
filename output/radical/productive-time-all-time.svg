@@ -37,14 +37,14 @@
   <rect x="168.38" y="109.35" width="11.12" height="45.65" rx="2" fill="#ae81ff"><title>11:00 — 83 commits</title></rect>
   <rect x="180.50" y="109.35" width="11.12" height="45.65" rx="2" fill="#ae81ff"><title>12:00 — 83 commits</title></rect>
   <rect x="192.62" y="87.35" width="11.12" height="67.65" rx="2" fill="#ae81ff"><title>13:00 — 123 commits</title></rect>
-  <rect x="204.75" y="120.90" width="11.12" height="34.10" rx="2" fill="#ae81ff"><title>14:00 — 62 commits</title></rect>
+  <rect x="204.75" y="119.80" width="11.12" height="35.20" rx="2" fill="#ae81ff"><title>14:00 — 64 commits</title></rect>
   <rect x="216.88" y="132.45" width="11.12" height="22.55" rx="2" fill="#ae81ff"><title>15:00 — 41 commits</title></rect>
   <rect x="229.00" y="118.70" width="11.12" height="36.30" rx="2" fill="#ae81ff"><title>16:00 — 66 commits</title></rect>
   <rect x="241.12" y="122.55" width="11.12" height="32.45" rx="2" fill="#ae81ff"><title>17:00 — 59 commits</title></rect>
   <rect x="253.25" y="119.80" width="11.12" height="35.20" rx="2" fill="#ae81ff"><title>18:00 — 64 commits</title></rect>
   <rect x="265.38" y="121.45" width="11.12" height="33.55" rx="2" fill="#ae81ff"><title>19:00 — 61 commits</title></rect>
-  <rect x="277.50" y="126.40" width="11.12" height="28.60" rx="2" fill="#ae81ff"><title>20:00 — 52 commits</title></rect>
-  <rect x="289.62" y="137.95" width="11.12" height="17.05" rx="2" fill="#ae81ff"><title>21:00 — 31 commits</title></rect>
+  <rect x="277.50" y="125.85" width="11.12" height="29.15" rx="2" fill="#ae81ff"><title>20:00 — 53 commits</title></rect>
+  <rect x="289.62" y="137.40" width="11.12" height="17.60" rx="2" fill="#ae81ff"><title>21:00 — 32 commits</title></rect>
   <rect x="301.75" y="114.30" width="11.12" height="40.70" rx="2" fill="#ae81ff"><title>22:00 — 74 commits</title></rect>
   <rect x="313.88" y="116.50" width="11.12" height="38.50" rx="2" fill="#ae81ff"><title>23:00 — 70 commits</title></rect>
   <text x="180" y="189" font-size="11" fill="#f8d847" text-anchor="middle">hour of day</text>
