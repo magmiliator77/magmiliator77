@@ -10,9 +10,9 @@
   <circle cx="102" cy="48" r="1" fill="#f8d847" fill-opacity="0.35"/>
   <circle cx="114" cy="48" r="1" fill="#f8d847" fill-opacity="0.35"/>
   <circle cx="126" cy="48" r="1.83" fill="#ae81ff"><title>Mon 07:00 — 7</title></circle>
-  <circle cx="138" cy="48" r="1.96" fill="#ae81ff"><title>Mon 08:00 — 8</title></circle>
-  <circle cx="150" cy="48" r="3.39" fill="#ae81ff"><title>Mon 09:00 — 24</title></circle>
-  <circle cx="162" cy="48" r="3.10" fill="#ae81ff"><title>Mon 10:00 — 20</title></circle>
+  <circle cx="138" cy="48" r="2.40" fill="#ae81ff"><title>Mon 08:00 — 12</title></circle>
+  <circle cx="150" cy="48" r="3.86" fill="#ae81ff"><title>Mon 09:00 — 31</title></circle>
+  <circle cx="162" cy="48" r="3.18" fill="#ae81ff"><title>Mon 10:00 — 21</title></circle>
   <circle cx="174" cy="48" r="2.30" fill="#ae81ff"><title>Mon 11:00 — 11</title></circle>
   <circle cx="186" cy="48" r="1.96" fill="#ae81ff"><title>Mon 12:00 — 8</title></circle>
   <circle cx="198" cy="48" r="3.86" fill="#ae81ff"><title>Mon 13:00 — 31</title></circle>
