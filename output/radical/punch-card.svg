@@ -128,7 +128,7 @@
   <circle cx="318" cy="116" r="1.50" fill="#ae81ff"><title>Fri 23:00 — 2</title></circle>
   <text x="34" y="137" font-size="10" fill="#f8d847" text-anchor="end">Sat</text>
   <circle cx="42" cy="133" r="2.08" fill="#ae81ff"><title>Sat 00:00 — 9</title></circle>
-  <circle cx="54" cy="133" r="1.55" fill="#ae81ff"><title>Sat 01:00 — 5</title></circle>
+  <circle cx="54" cy="133" r="1.50" fill="#ae81ff"><title>Sat 01:00 — 4</title></circle>
   <circle cx="66" cy="133" r="1.50" fill="#ae81ff"><title>Sat 02:00 — 2</title></circle>
   <circle cx="78" cy="133" r="1" fill="#f8d847" fill-opacity="0.35"/>
   <circle cx="90" cy="133" r="1" fill="#f8d847" fill-opacity="0.35"/>
@@ -142,7 +142,7 @@
   <circle cx="186" cy="133" r="1.50" fill="#ae81ff"><title>Sat 12:00 — 3</title></circle>
   <circle cx="198" cy="133" r="1.50" fill="#ae81ff"><title>Sat 13:00 — 4</title></circle>
   <circle cx="210" cy="133" r="1.50" fill="#ae81ff"><title>Sat 14:00 — 3</title></circle>
-  <circle cx="222" cy="133" r="1.55" fill="#ae81ff"><title>Sat 15:00 — 5</title></circle>
+  <circle cx="222" cy="133" r="1.83" fill="#ae81ff"><title>Sat 15:00 — 7</title></circle>
   <circle cx="234" cy="133" r="1.50" fill="#ae81ff"><title>Sat 16:00 — 1</title></circle>
   <circle cx="246" cy="133" r="2.30" fill="#ae81ff"><title>Sat 17:00 — 11</title></circle>
   <circle cx="258" cy="133" r="1.50" fill="#ae81ff"><title>Sat 18:00 — 2</title></circle>
@@ -160,7 +160,7 @@
   <circle cx="102" cy="150" r="1" fill="#f8d847" fill-opacity="0.35"/>
   <circle cx="114" cy="150" r="1" fill="#f8d847" fill-opacity="0.35"/>
   <circle cx="126" cy="150" r="1" fill="#f8d847" fill-opacity="0.35"/>
-  <circle cx="138" cy="150" r="1.70" fill="#ae81ff"><title>Sun 08:00 — 6</title></circle>
+  <circle cx="138" cy="150" r="1.83" fill="#ae81ff"><title>Sun 08:00 — 7</title></circle>
   <circle cx="150" cy="150" r="1.50" fill="#ae81ff"><title>Sun 09:00 — 1</title></circle>
   <circle cx="162" cy="150" r="1.96" fill="#ae81ff"><title>Sun 10:00 — 8</title></circle>
   <circle cx="174" cy="150" r="1.50" fill="#ae81ff"><title>Sun 11:00 — 3</title></circle>
